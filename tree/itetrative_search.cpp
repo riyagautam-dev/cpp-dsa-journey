@@ -8,7 +8,7 @@ public:
     int index;
     Node* left;
     Node* right;
-
+    
     Node(int value, int idx) {
         data = value;
         index = idx;
